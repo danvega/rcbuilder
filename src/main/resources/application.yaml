@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: rcbuilder
+server:
+  port: 8081
